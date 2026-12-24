@@ -50,9 +50,6 @@ If you only want players to travel between towns, you don't need to wait for thi
 [fast travel](https://github.com/WeAreAllYokoi/eesdk/blob/main/wiki/Fast-travel.md) already has ticket sellers and a
 list of destinations.
 
-ADMG-101 isn't public yet, and neither are the packages the SDK builds against. You can read the SDK's source and
-guides now, but you can't build a mod with them until ADMG-101 is released.
-
 ## Art
 
 There's no art in this repository yet, and no Nintendo art will be added. If the station uses pieces from the game,
